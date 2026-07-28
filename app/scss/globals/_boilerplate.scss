@@ -1,0 +1,72 @@
+@use "../util" as u;
+
+html {
+  box-sizing: border-box;
+  font-size: 100%;
+}
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+body {
+  font-family: var(--ff);
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  display: grid;
+}
+
+.visually-hidden {
+  position: absolute;
+  left: -10000px;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+
+  &.skip-link:focus {
+    left: 0;
+    color: var(--color-text-dark);
+    background-color: var(--color-bg-main);
+    width: auto;
+    height: auto;
+    padding: 10px;
+    border: 2px solid var(--color-focus);
+  }
+}
+
+ul {
+  list-style: none;
+}
+
+a,
+a:visited,
+a:link {
+  text-decoration: none;
+}
+
+a {
+  font: inherit;
+}
+
+button {
+  display: block;
+  font: inherit;
+  border: none;
+  background: none;
+}
+
+picture,
+img {
+  display: block;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}

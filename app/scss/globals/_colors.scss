@@ -1,0 +1,15 @@
+:root {
+  --c-white: hsl(0, 0%, 100%);
+  --c-black: hsl(0, 0%, 0%);
+  --c-grey-800: hsl(0, 0%, 27%);
+  --c-grey-500: hsl(0, 0%, 63%);
+  --c-grey-200: hsl(0, 0%, 85%);
+  --c-grey-100: hsl(0, 0%, 94%);
+  --c-grey-50: hsl(0, 0%, 98%);
+
+  --color-focus: var(--c-white);
+  --color-bg-main: var(--c-white);
+  --color-text-dark: var(--c-black);
+  --color-text-light: var(--c-white);
+  --color-text-main: var(--color-text-dark);
+}

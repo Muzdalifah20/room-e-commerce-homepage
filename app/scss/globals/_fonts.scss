@@ -1,0 +1,50 @@
+@use "../util/functions" as f;
+
+/* league-spartan-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "League Spartan";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../../../assets/fonts/league-spartan-v15-latin-500.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* league-spartan-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "League Spartan";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../../../assets/fonts/league-spartan-v15-latin-600.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* league-spartan-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "League Spartan";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../../../assets/fonts/league-spartan-v15-latin-700.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+:root {
+  --ff: "League Spartan", Arial, Helvetica, sans-serif;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fs-48: f.rem(48);
+  --fs-40: f.rem(40);
+  --fs-16: f.rem(16);
+  --fs-15: f.rem(15);
+
+  --lh-90: 0.9;
+  --lh-100: 1;
+  --lh-140: 1.4;
+
+  --ls-2: -2px;
+  --ls-0-5: 0.5px;
+  --ls-0-7: 0.7px;
+  --ls-7: 7px;
+  --ls-12-5: 12.5px;
+}
