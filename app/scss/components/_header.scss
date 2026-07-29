@@ -2,7 +2,9 @@
 
 .topnav {
   position: absolute;
-  z-index: 1;
+  top: 0;
+  width: 100vw;
+  z-index: 10;
   display: flex;
   align-items: center;
   padding-inline-start: 20px;
@@ -16,14 +18,100 @@
     gap: 56px;
   }
 
+  nav {
+    @include u.breakpoint-down(large) {
+      width: 46vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    @include u.breakpoint-down(medium) {
+      width: 48vw;
+    }
+  }
+
   &__home {
+    @include u.breakpoint-down(large) {
+      order: 2;
+      translate: -100% 0;
+    }
     img {
       width: 61.72px;
       height: 13.06px;
     }
+  }
 
+  &__open {
+    cursor: pointer;
+    @include u.breakpoint(large) {
+      display: none;
+    }
+
+    &[aria-expanded="true"] {
+      + .topnav__menu {
+        translate: 0;
+      }
+    }
+  }
+
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: hsla(0, 0%, 0%, 0.5);
+    opacity: 0;
+    transition: opacity 500ms ease;
+    pointer-events: none;
+  }
+
+  .overlay.active {
+    opacity: 1;
+  }
+
+  &__menu {
     @include u.breakpoint-down(large) {
-      justify-self: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 48px 24px;
+      background-color: var(--color-bg-menu);
+      display: flex;
+      z-index: 1;
+      align-items: center;
+      justify-content: space-between;
+      translate: -100%;
+      transition: translate 500ms ease-in-out;
+
+      &.remove-transition {
+        transition: none;
+      }
+
+      @include u.breakpoint(medium) {
+        padding-inline: 64px;
+      }
+    }
+  }
+
+  &__mobile {
+    display: flex;
+    align-items: center;
+  }
+
+  &__close {
+    cursor: pointer;
+    @include u.breakpoint-down(large) {
+      img {
+        width: 100%;
+      }
+    }
+
+    @include u.breakpoint(large) {
+      display: none;
     }
   }
 
@@ -31,6 +119,8 @@
     display: flex;
     align-items: center;
     gap: 32px;
+    @include u.breakpoint-down(large) {
+    }
   }
 
   &__item {
@@ -42,5 +132,9 @@
     text-transform: lowercase;
     font-size: var(--fs-15);
     line-height: var(--lh-100);
+
+    @include u.breakpoint-down(large) {
+      color: var(--color-text-dark);
+    }
   }
 }
