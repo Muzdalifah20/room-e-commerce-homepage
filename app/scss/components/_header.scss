@@ -1,0 +1,46 @@
+@use "../util" as u;
+
+.topnav {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  padding-inline-start: 20px;
+  padding-block: 48px;
+
+  @include u.breakpoint(medium) {
+    padding-inline-start: 64px;
+  }
+  @include u.breakpoint(large) {
+    padding-block-start: 64px;
+    gap: 56px;
+  }
+
+  &__home {
+    img {
+      width: 61.72px;
+      height: 13.06px;
+    }
+
+    @include u.breakpoint-down(large) {
+      justify-self: center;
+    }
+  }
+
+  &__links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  &__item {
+    display: grid;
+  }
+
+  &__link {
+    color: var(--color-text-light);
+    text-transform: lowercase;
+    font-size: var(--fs-15);
+    line-height: var(--lh-100);
+  }
+}

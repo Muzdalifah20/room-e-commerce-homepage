@@ -27,11 +27,198 @@
     <script src="./app/js/main.js" defer></script>
   </head>
   <body>
-    Home Shop About Contact Discover innovative ways to decorate We provide
-    unmatched quality, comfort, and style for property owners across the
-    country. Our experts combine form and function in bringing your vision to
-    life. Create a room in your own style with our collection and make your
-    property a reflection of you and what you love. Shop now We are available
+    <a href="#mainContent" class="visually-hidden skip-link"
+      >Skip to main content</a
+    >
+    <h1 class="visually-hidden">Welcome to Room Shop</h1>
+
+    <header class="topnav">
+      <a href="./index.html" aria-label="home page link" class="topnav__home">
+        <img
+          src="./assets/images/logo.svg"
+          alt="Room logo"
+          width="62"
+          height="14"
+        />
+      </a>
+
+      <ul class="topnav__links">
+        <div class="topnav__mobile">
+          <button>
+            <img
+              src="./assets/images/icon-hamburger.svg"
+              alt=""
+              width="20"
+              height="14"
+            />
+          </button>
+        </div>
+        <li class="topnav__item">
+          <a href="./index.html" class="topnav__link">Home</a>
+        </li>
+        <li class="topnav__item">
+          <a href="#" class="topnav__link">Shop</a>
+        </li>
+        <li class="topnav__item">
+          <a href="#" class="topnav__link">About</a>
+        </li>
+        <li class="topnav__item">
+          <a href="#" class="topnav__link">Contact</a>
+        </li>
+      </ul>
+    </header>
+    <main id="mainContent">
+      <div class="dashboard">
+        <section class="carousel" aria-labelledby="carouselHeading">
+          <h2 class="visually-hidden" id="carouselHeading">
+            Collection of selected furnitures
+          </h2>
+          <div
+            class="visually-hidden live-region"
+            aria-atomic="true"
+            aria-live="polite"
+          ></div>
+          <ul class="carousel__slides">
+            <li class="carousel__slide">
+              <picture class="carousel__picture">
+                <source
+                  media="(min-width: 43.75em)"
+                  srcset="./assets/images/desktop-image-hero-1.jpg"
+                  width="840"
+                  height="534"
+                />
+                <img
+                  src="./assets/images/mobile-image-hero-1.jpg"
+                  alt="2 set of white chairs next to a table that has a green plant in pot on top"
+                  class="carousel__image"
+                  width="375"
+                  height="350"
+                />
+              </picture>
+            </li>
+            <li class="carousel__slide" hidden>
+              <picture class="carousel__picture">
+                <source
+                  media="(min-width: 43.75em)"
+                  srcset="./assets/images/desktop-image-hero-2.jpg"
+                  width="840"
+                  height="534"
+                />
+                <img
+                  src="./assets/images/mobile-image-hero-2.jpg"
+                  alt="3 chairs, orange to left then green one in the middel, the third one to the right is white chair all in brown background"
+                  class="carousel__image"
+                  width="375"
+                  height="350"
+                />
+              </picture>
+            </li>
+            <li class="carousel__slide" hidden>
+              <picture class="carousel__picture">
+                <source
+                  media="(min-width: 43.75em)"
+                  srcset="./assets/images/desktop-image-hero-3.jpg"
+                  width="840"
+                  height="534"
+                />
+                <img
+                  src="./assets/images/mobile-image-hero-3.jpg"
+                  alt="black chair in the middel of dark grey background"
+                  class="carousel__image"
+                  width="375"
+                  height="350"
+                />
+              </picture>
+            </li>
+          </ul>
+          <ul class="carousel__controls">
+            <li>
+              <button
+                type="button"
+                class="carousel__btn btn-prev"
+                aria-label="previous image"
+              >
+                <img
+                  src="./assets/images/icon-angle-left.svg"
+                  alt=""
+                  width="14"
+                  height="24"
+                />
+              </button>
+            </li>
+            <li>
+              <button
+                type="button"
+                class="carousel__btn btn-next"
+                aria-label="next image"
+              >
+                <img
+                  src="./assets/images/icon-angle-right.svg"
+                  alt=""
+                  width="14"
+                  height="24"
+                />
+              </button>
+            </li>
+          </ul>
+        </section>
+        <section class="discover">
+          <div class="wrapper">
+            <div class="discover__content">
+              <h2 class="discover__title">
+                Discover innovative ways to decorate
+              </h2>
+              <p class="discover__description">
+                We provide unmatched quality, comfort, and style for property
+                owners across the country. Our experts combine form and function
+                in bringing your vision to life. Create a room in your own style
+                with our collection and make your property a reflection of you
+                and what you love.
+              </p>
+            </div>
+            <button type="button" class="discover__btn">
+              Shop now
+
+              <img
+                src="./assets/images/icon-arrow.svg"
+                alt=""
+                width="40"
+                height="12"
+              />
+            </button>
+          </div>
+        </section>
+        <section class="about">
+          <img
+            class="about__dark-image"
+            src="./assets/images/image-about-dark.jpg"
+            alt="2 black chairs infront of grey bed in dark background"
+            width="440"
+            height="266"
+          />
+          <div class="wrapper about__content">
+            <h2 class="about__title">About our furniture</h2>
+            <p class="about__description">
+              Our multifunctional collection blends design and function to suit
+              your individual taste. Make each room unique, or pick a cohesive
+              theme that best express your interests and what inspires you. Find
+              the furniture pieces you need, from traditional to contemporary
+              styles or anything in between. Product specialists are available
+              to help you create your dream space.
+            </p>
+          </div>
+
+          <img
+            class="about__light-image"
+            src="./assets/images/image-about-light.jpg"
+            alt="A white chair in grey light background"
+            width="440"
+            height="266"
+          />
+        </section>
+      </div>
+    </main>
+    <!--      .  We are available
     all across the globe With stores all over the world, it's easy for you to
     find furniture for your home or place of business. Locally, we’re in most
     major cities throughout the country. Find the branch nearest you using our
@@ -40,17 +227,6 @@
     high level of quality. Our company has invested in advanced technology to
     ensure that every product is made as perfect and as consistent as possible.
     With three decades of experience in this industry, we understand what
-    customers want for their home and office. Shop now About our furniture Our
-    multifunctional collection blends design and function to suit your
-    individual taste. Make each room unique, or pick a cohesive theme that best
-    express your interests and what inspires you. Find the furniture pieces you
-    need, from traditional to contemporary styles or anything in between.
-    Product specialists are available to help you create your dream space.
-
-    <footer class="attribution">
-      Challenge by
-      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
-      Coded by <a href="#">Your Name Here</a>.
-    </footer>
+    customers want for their home and office. Shop now  -->
   </body>
 </html>

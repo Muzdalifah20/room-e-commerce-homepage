@@ -1,0 +1,51 @@
+@use "../util" as u;
+
+.discover {
+  padding-block: 64px;
+  @include u.breakpoint(large) {
+    width: 41.6vw;
+    max-width: u.em(600);
+    grid-area: discover;
+    padding-inline: 100px;
+    padding-block: 0;
+    margin-block: auto;
+    // padding-block: 139px;
+  }
+
+  &__title {
+    font-weight: var(--fw-semibold);
+    font-size: var(--fs-40);
+    line-height: var(--lh-100);
+    letter-spacing: var(--ls-2);
+    padding-block-end: 16px;
+    @include u.breakpoint(medium) {
+      font-size: var(--fs-48);
+      line-height: var(--lh-90);
+      width: 19ch;
+    }
+
+    @include u.breakpoint(medium) {
+      width: auto;
+    }
+  }
+
+  &__description {
+    padding-block-end: 32px;
+    @include u.breakpoint(medium) {
+      padding-block-end: 16px;
+    }
+  }
+
+  &__btn {
+    display: flex;
+    align-items: center;
+    font-size: var(--fs-15);
+    line-height: var(--lh-100);
+    letter-spacing: var(--ls-12-5);
+    text-transform: uppercase;
+
+    @include u.breakpoint-down(medium) {
+      justify-content: space-between;
+    }
+  }
+}

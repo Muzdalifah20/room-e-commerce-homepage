@@ -1,4 +1,5 @@
 @use "./functions" as f;
+@use "sass:map";
 
 $breakpoints-up: (
   "medium": f.em(700),
@@ -10,14 +11,14 @@ $breakpoints-down: (
   "large": f.em(1119.98),
 );
 
-@mixin breakpoin($size) {
-  @media (min-width: map-get($breakpoints-u, $size)) {
+@mixin breakpoint-down($size) {
+  @media (max-width: map.get($breakpoints-down, $size)) {
     @content;
   }
 }
 
-@mixin breakpoint-down($size) {
-  @media (max-width: map-get($breakpoints-down, $size)) {
+@mixin breakpoint($size) {
+  @media (min-width: map.get($breakpoints-up, $size)) {
     @content;
   }
 }

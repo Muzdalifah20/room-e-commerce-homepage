@@ -15,7 +15,11 @@ html {
 
 body {
   font-family: var(--ff);
+  font-weight: var(--fw-medium);
+  font-size: var(--fs-16);
+  line-height: var(--lh-140);
   background-color: var(--color-bg-main);
+  // background-color: black;
   color: var(--color-text-main);
   display: grid;
 }

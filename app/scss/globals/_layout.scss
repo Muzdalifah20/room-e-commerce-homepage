@@ -1,0 +1,25 @@
+@use "../util" as u;
+
+.wrapper {
+  @include u.breakpoint-down(large) {
+    display: grid;
+    grid-template-columns: 1fr u.em(640) 1fr;
+  }
+
+  @include u.breakpoint-down(medium) {
+    grid-template-columns: 1fr calc(100% - u.em(32.5)) 1fr;
+  }
+  > * {
+    grid-column: 2;
+  }
+}
+
+.dashboard {
+  // 58.8 41.6
+  @include u.breakpoint(large) {
+    display: grid;
+    grid-template-areas:
+      "carousel carousel carousel discover discover"
+      "about about about about about";
+  }
+}

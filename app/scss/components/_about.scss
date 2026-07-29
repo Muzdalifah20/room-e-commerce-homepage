@@ -1,0 +1,50 @@
+@use "../util" as u;
+
+.about {
+  @include u.breakpoint(large) {
+    grid-area: about;
+    display: flex;
+    align-items: center;
+  }
+  &__content {
+    padding-block: 64px;
+    @include u.breakpoint(large) {
+      padding-inline: 48px;
+      padding-block: 0;
+    }
+  }
+
+  img {
+    width: 100%;
+  }
+
+  &__light-image {
+    @include u.breakpoint(large) {
+      max-width: 440px;
+    }
+  }
+
+  &__dark-image {
+    @include u.breakpoint(large) {
+      max-width: 420px;
+    }
+  }
+
+  &__title {
+    text-transform: uppercase;
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-14);
+    line-height: var(--lh-157);
+    letter-spacing: var(--ls-5-83);
+    padding-block-end: 16px;
+
+    @include u.breakpoint(large) {
+      font-size: var(--fs-16);
+      line-height: var(--lh-140);
+    }
+  }
+
+  &__description {
+    // width: 40ch;
+  }
+}
