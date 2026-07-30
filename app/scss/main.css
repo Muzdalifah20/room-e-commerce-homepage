@@ -65,9 +65,13 @@ img {
   display: block;
 }
 
-a:focus-visible,
+a:focus-visible {
+  outline: 2px dotted var(--color-focus);
+  outline-offset: 3px;
+}
+
 button:focus-visible {
-  outline: 2px solid var(--color-focus);
+  outline: 2px dotted var(--color-btn-focus);
   outline-offset: 3px;
 }
 
@@ -85,6 +89,8 @@ p {
   --c-grey-100: hsl(0, 0%, 94%);
   --c-grey-50: hsl(0, 0%, 98%);
   --color-focus: var(--c-white);
+  --color-btn-focus-bg: var(--c-grey-800);
+  --color-btn-focus: var(--c-grey-500);
   --color-border: var(--c-white);
   --color-bg-main: var(--c-white);
   --color-bg-menu: var(--c-white);
@@ -343,6 +349,10 @@ p {
   display: grid;
   place-items: center;
   cursor: pointer;
+  transition: background 200ms ease-in-out;
+}
+.carousel__btn:hover, .carousel__btn:focus, .carousel__btn:active {
+  background: var(--color-btn-focus-bg);
 }
 
 .discover {
@@ -392,11 +402,16 @@ p {
   line-height: var(--lh-100);
   letter-spacing: var(--ls-12-5);
   text-transform: uppercase;
+  cursor: pointer;
+  transition: color 200ms ease-in-out;
 }
 @media (max-width: 43.74875em) {
   .discover__btn {
     justify-content: space-between;
   }
+}
+.discover__btn:hover, .discover__btn:focus, .discover__btn:active {
+  color: var(--color-btn-focus);
 }
 
 @media (min-width: 75em) {

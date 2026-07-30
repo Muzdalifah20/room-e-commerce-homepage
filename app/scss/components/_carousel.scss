@@ -69,5 +69,12 @@
     display: grid;
     place-items: center;
     cursor: pointer;
+    transition: background 200ms ease-in-out;
+
+    &:hover,
+    &:focus,
+    &:active {
+      background: var(--color-btn-focus-bg);
+    }
   }
 }
