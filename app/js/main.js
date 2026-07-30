@@ -6,7 +6,6 @@ const main = document.querySelector("main");
 const menuOverlay = document.querySelector("#menuOverlay");
 const media = window.matchMedia("(width < 75em)");
 
-console.log(btnClose);
 function setUpTopnav(e) {
   if (!topMenu || !body) return;
   if (e.matches) {
