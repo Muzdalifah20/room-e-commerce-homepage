@@ -92,6 +92,8 @@ p {
   --color-btn-focus-bg: var(--c-grey-800);
   --color-btn-focus: var(--c-grey-500);
   --color-border: var(--c-white);
+  --color-underline: var(--c-white);
+  --color-underline-dark: var(--c-black);
   --color-bg-main: var(--c-white);
   --color-bg-menu: var(--c-white);
   --color-controls-btn-bg: var(--c-black);
@@ -288,6 +290,7 @@ p {
   display: grid;
 }
 .topnav__link {
+  position: relative;
   color: var(--color-text-light);
   text-transform: lowercase;
   font-size: var(--fs-15);
@@ -297,6 +300,26 @@ p {
   .topnav__link {
     color: var(--color-text-dark);
   }
+}
+.topnav__link::after {
+  position: absolute;
+  content: "";
+  bottom: -6px;
+  left: 50%;
+  width: 16px;
+  height: 2px;
+  translate: -50%;
+  background: var(--color-underline);
+  transition: translate 200ms ease-in-out;
+  transform: scaleX(0);
+}
+@media (max-width: 69.99875em) {
+  .topnav__link::after {
+    background: var(--color-underline-dark);
+  }
+}
+.topnav__link:hover::after, .topnav__link:focus::after, .topnav__link:active::after {
+  transform: scale(1);
 }
 
 .carousel {

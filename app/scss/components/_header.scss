@@ -128,6 +128,7 @@
   }
 
   &__link {
+    position: relative;
     color: var(--color-text-light);
     text-transform: lowercase;
     font-size: var(--fs-15);
@@ -135,6 +136,28 @@
 
     @include u.breakpoint-down(large) {
       color: var(--color-text-dark);
+    }
+
+    &::after {
+      position: absolute;
+      content: "";
+      bottom: -6px;
+      left: 50%;
+      width: 16px;
+      height: 2px;
+      translate: -50%;
+      background: var(--color-underline);
+      transition: translate 200ms ease-in-out;
+      transform: scaleX(0);
+      @include u.breakpoint-down(large) {
+        background: var(--color-underline-dark);
+      }
+    }
+
+    &:hover::after,
+    &:focus::after,
+    &:active::after {
+      transform: scale(1);
     }
   }
 }
