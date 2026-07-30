@@ -1,5 +1,7 @@
 const carousel = document.querySelector(".carousel");
+const heroCarousel = document.querySelector(".hero");
 const slides = carousel.querySelectorAll(".carousel__slide");
+const heroSlides = heroCarousel.querySelectorAll(".hero__slide");
 const controls = carousel.querySelector(".carousel__controls");
 const btnPrev = controls.querySelector("#btnPrev");
 const btnNext = controls.querySelector("#btnNext");
@@ -16,6 +18,13 @@ function setSlides(newCurrent, setFocusHere = false, announceItem = false) {
   if (newCurrent < 0) newCurrent = slidesLength - 1;
 
   slides.forEach((slide, i) => {
+    const isCurrent = i === newCurrent;
+    slide.classList.toggle("current", isCurrent);
+    slide.hidden = !isCurrent;
+    slide.setAttribute("aria-hidden", String(!isCurrent));
+  });
+
+  heroSlides.forEach((slide, i) => {
     const isCurrent = i === newCurrent;
     slide.classList.toggle("current", isCurrent);
     slide.hidden = !isCurrent;

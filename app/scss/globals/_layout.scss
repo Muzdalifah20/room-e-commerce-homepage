@@ -19,7 +19,7 @@
   @include u.breakpoint(large) {
     display: grid;
     grid-template-areas:
-      "carousel carousel carousel discover discover"
+      "carousel carousel carousel hero hero"
       "about about about about about";
   }
 }

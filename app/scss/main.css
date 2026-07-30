@@ -121,7 +121,7 @@ p {
 @media (min-width: 75em) {
   .dashboard {
     display: grid;
-    grid-template-areas: "carousel carousel carousel discover discover" "about about about about about";
+    grid-template-areas: "carousel carousel carousel hero hero" "about about about about about";
   }
 }
 
@@ -378,20 +378,20 @@ p {
   background: var(--color-btn-focus-bg);
 }
 
-.discover {
+.hero {
   padding-block: 64px;
 }
 @media (min-width: 75em) {
-  .discover {
+  .hero {
     width: 41.6vw;
     max-width: 37.5em;
-    grid-area: discover;
+    grid-area: hero;
     padding-inline: 100px;
     padding-block: 0;
     margin-block: auto;
   }
 }
-.discover__title {
+.hero__title {
   font-weight: var(--fw-semibold);
   font-size: var(--fs-40);
   line-height: var(--lh-100);
@@ -399,26 +399,26 @@ p {
   padding-block-end: 16px;
 }
 @media (min-width: 43.75em) {
-  .discover__title {
+  .hero__title {
     font-size: var(--fs-48);
     line-height: var(--lh-90);
     width: 19ch;
   }
 }
 @media (min-width: 43.75em) {
-  .discover__title {
+  .hero__title {
     width: auto;
   }
 }
-.discover__description {
+.hero__description {
   padding-block-end: 32px;
 }
 @media (min-width: 43.75em) {
-  .discover__description {
+  .hero__description {
     padding-block-end: 16px;
   }
 }
-.discover__btn {
+.hero__btn {
   display: flex;
   align-items: center;
   font-size: var(--fs-15);
@@ -429,11 +429,11 @@ p {
   transition: color 200ms ease-in-out;
 }
 @media (max-width: 43.74875em) {
-  .discover__btn {
+  .hero__btn {
     justify-content: space-between;
   }
 }
-.discover__btn:hover, .discover__btn:focus, .discover__btn:active {
+.hero__btn:hover, .hero__btn:focus, .hero__btn:active {
   color: var(--color-btn-focus);
 }
 

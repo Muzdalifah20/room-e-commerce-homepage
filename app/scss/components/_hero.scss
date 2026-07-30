@@ -1,11 +1,11 @@
 @use "../util" as u;
 
-.discover {
+.hero {
   padding-block: 64px;
   @include u.breakpoint(large) {
     width: 41.6vw;
     max-width: u.em(600);
-    grid-area: discover;
+    grid-area: hero;
     padding-inline: 100px;
     padding-block: 0;
     margin-block: auto;
